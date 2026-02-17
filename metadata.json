@@ -1,0 +1,7 @@
+{
+  "name": "LegoSort Mistrz",
+  "description": "Aplikacja do inwentaryzacji i sortowania zestawów LEGO z integracją BrickLink i asystentem AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
